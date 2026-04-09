@@ -1,0 +1,211 @@
+.fondo {
+    background-image: url(https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba13-skyblue-select-202503?wid=892&hei=820&fmt=jpeg&qlt=90&.v=M2RyY09CWXlTQUp1KzEveHR6VXNxcTQ1bzN1SitYTU83Mm9wbk1xa1lWN2h4SGtCQ2R3aStVaDRhL2VUV1NjdkJkRlpCNVhYU3AwTldRQldlSnpRa0lIV0Fmdk9rUlVsZ3hnNXZ3K3lEVlk);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-color: rgb(255, 255, 255);
+    height: 1000px;
+    margin: 10px;
+    background-size: contain; /* Cambié cover por contain */
+}
+html{
+    background-color: rgb(255, 255, 255);
+
+}
+.air{
+    height: 15vh; /* Altura de la ventana del navegador */
+    margin: 30px;
+    justify-content: left; /* Centrado horizontal */
+    font-family: Arial, sans-serif;
+    color: rgb(114, 114, 114);
+    max-width: 800px; /* Máximo ancho del texto */
+    text-align: left;
+    font-size: 24px;
+}
+.diseño{
+    color: rgb(114, 114, 114);
+    text-align: center;
+    font-size: 14px;
+}
+.fotodiseño{
+    text-align: center;
+
+}
+.caracteristicas{
+    text-align: center;
+    color: rgb(114, 114, 114);
+    font-size: 54px;
+}
+.fotocarac{
+    text-align: center;
+}
+.textocarac{
+    color: rgb(114, 114, 114);
+    margin-top: 100px;
+    max-width: 1000px;;
+    margin: auto;
+    text-align: center;
+}
+.pro{
+    height: 15vh; /* Altura de la ventana del navegador */
+    margin: 30px;
+    justify-content: left; /* Centrado horizontal */
+    font-family: Arial, sans-serif;
+    color: rgb(114, 114, 114);
+    max-width: 800px; /* Máximo ancho del texto */
+    text-align: left;
+    font-size: 24px;
+    margin-top: 150px;
+}
+.lomaspro{
+        color: rgb(114, 114, 114);
+        text-align: center;
+        font-size: 14px;
+}
+.fotopro{
+    text-align: center;
+}
+.caracteristicas2{
+    text-align: center;
+    color: rgb(114, 114, 114);
+    font-size: 54px;
+}
+.textocarac2{
+    color: rgb(114, 114, 114);
+    margin-top: 100px;
+    max-width: 1000px;;
+    margin: auto;
+    text-align: center;
+}
+.fotocarac2{
+    text-align: center;
+}
+.imac{
+    height: 15vh; /* Altura de la ventana del navegador */
+    margin: 30px;
+    justify-content: left; /* Centrado horizontal */
+    font-family: Arial, sans-serif;
+    color: rgb(114, 114, 114);
+    max-width: 800px; /* Máximo ancho del texto */
+    text-align: left;
+    font-size: 24px;
+    margin-top: 150px;
+}
+.poder{
+    color: rgb(114, 114, 114);
+    text-align: center;
+    font-size: 14px;
+
+}
+.fotoimac{
+    text-align: center;
+}
+.caracteristicas3{
+    text-align: center;
+    color: rgb(114, 114, 114);
+    font-size: 54px; 
+}
+.fotocarac3{
+    text-align: center;
+}
+.textocarac3{
+    color: rgb(114, 114, 114);
+    margin-top: 100px;
+    max-width: 1000px;;
+    margin: auto;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+.precio{
+    color: rgb(114, 114, 114);
+    text-align: center;
+    font-size: 15px;
+    margin-top: 150px;
+}
+.info{
+    font-size: 20px;
+    text-align: center;
+    color: rgb(0, 62, 231);
+    margin-top: 100px;
+}
+.dispositivos1{
+    margin: 0; /*márgenes por defecto */
+    display: flex;
+    justify-content: center; /*Centrado horizontal*/
+    align-items: center;    /*Centrado vertical*/
+    color: rgb(114, 114, 114);
+    font-size: 20px; 
+    margin-top: 100px;
+}
+.tres-palabras {
+    display: flex;
+    justify-content: space-between; /*Espacio entre las tres palabras*/
+    align-items: center;            /*Alinea verticalmente */
+    width: 100%;                    /*Ocupa todo el ancho posible*/
+    margin: 5;                      /*margen por defecto */
+    padding: 10px 120px;                /*espacio a los lados*/
+  }
+  .fotos {
+    display: flex;
+    justify-content: space-between;  /*Espacio entre fotos*/
+    align-items: center;
+    margin: 0 auto;          /* Centrar horizontalmente*/
+    padding: 0 0px;         /* Espacio bordes*/
+    gap: 40px;               /* Espacio entre fotos*/
+  }
+  .fotos img {
+    width: 350px;
+    height: 270px;
+    border-radius: 15px; /*bordes redondos*/
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    cursor: pointer;
+  }
+  
+.fotos img:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+  }
+  .topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 48px;
+    background: rgba(255, 255, 255, 0.85); 
+    backdrop-filter: blur(12px);       /* efecto glass */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 0 20px;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+.topbar a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 300;
+    letter-spacing: 0.3px;
+    padding: 4px 0;
+    position: relative;
+    transition: color 0.25s ease;
+}
+.topbar a::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background: #000000;
+    border-radius: 10px;
+    transition: width 0.25s ease;
+}
+.topbar a:hover {
+    color: #000000;
+}
+.topbar a:hover::after {
+    width: 100%;
+}
+

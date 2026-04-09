@@ -1,0 +1,127 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,body{
+  height:100%;
+  font-family:-apple-system,BlinkMacSystemFont,"Inter",sans-serif;
+  background:#f5f5f7; 
+  color:#1d1d1f;
+}
+
+.titulo{
+  text-align:center;
+  padding:110px 20px 50px;
+}
+
+.titulo h1{
+  font-size:2.6rem;
+  font-weight:500;
+  letter-spacing:-0.5px;
+}
+
+.bienvenida{
+  display:flex;
+  justify-content:center;
+  text-align:center;
+  padding:30px 20%;
+}
+
+.bienvenida h1{
+  font-size:1.25rem;
+  font-weight:400;
+  line-height:1.8;
+  color:#424245;
+}
+
+.explora{
+  display:flex;
+  justify-content:center;
+  text-align:center;
+  padding:60px 20%;
+}
+
+.explora h1{
+  font-size:1.35rem;
+  font-weight:400;
+  color:#424245;
+}
+
+.dispositivos1,
+.dispositivos2{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  padding:60px 15% 30px;
+  text-align:center;
+  font-size:1.2rem;
+  font-weight:500;
+  color:#1d1d1f;
+}
+
+.dispositivos1 .item,
+.dispositivos2 .item{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.fotos{
+  display:flex;
+  justify-content:center;
+  gap:60px;
+  padding:30px 10% 90px;
+}
+
+.fotos img{
+  width:320px;
+  height:220px;
+  object-fit:cover;
+  border-radius:20px;
+  transition:0.35s ease;
+  box-shadow:0 15px 35px rgba(0,0,0,0.08);
+}
+
+.fotos img:hover{
+  transform:scale(1.04);
+  box-shadow:0 25px 50px rgba(0,0,0,0.15);
+}
+
+.topbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  height:60px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:45px;
+  background:rgba(255,255,255,0.75);
+  backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(0,0,0,0.06);
+  padding:0 40px;
+  z-index:1000;
+}
+
+.topbar a{
+  text-decoration:none;
+  color:#1d1d1f;
+  font-size:15px;
+  font-weight:400;
+  transition:0.3s ease;
+}
+
+.topbar a:hover{
+  opacity:0.6;
+}
+
+.iniciarsesion{
+  position:absolute;
+  left:40px;
+}
+
+.webapple{
+  position:absolute;
+  right:40px;
+}

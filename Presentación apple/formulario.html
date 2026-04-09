@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.formulario.css">
+</head>
+<body>
+    <div class="posicion">
+    <button class="botonNoche" id="botonNoche">Modo noche</button>
+    <button class="botonDia" id="botonDia">Modo dia</button>
+    </div>
+    <form action="index.html" method="GET">
+        <input type="text" placeholder="Introduce tu nombre" required><br>
+        <input type="email" placeholder="Introduce tu correo electrónico" required><br>
+        <input type="password" placeholder="Introduce una contraseña" required minlength="6"><br>
+        <input type="date" required><br>
+
+        <label class="check">
+            <input type="checkbox" required>
+            <span>Acepto los términos y condiciones</span>
+        </label><br>
+
+        <input type="submit" value="Enviar">
+    </form>
+    <script src="formulario.js"></script>
+</body>
+</html>
